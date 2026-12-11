@@ -1,6 +1,6 @@
 # Machine Learning for SEO Keyword Categorization
 
-I wrote this proposal in January 2021 for Croud, a digital marketing agency. It describes a faster keyword research system: tools to collect keyword data, categorize it automatically with machine learning, store it, and present it. I also tested the categorization step myself with BigML in Google Sheets.
+I wrote this proposal in January 2021 as a short freelance consulting task for Croud, a digital marketing agency. It describes a faster keyword research system: tools to collect keyword data, categorize it automatically with machine learning, store it, and present it. I also tested the categorization step myself with BigML in Google Sheets.
 
 The full proposal is in [Proposal for a New Keyword Research System.pdf](Proposal%20for%20a%20New%20Keyword%20Research%20System.pdf).
 
